@@ -10,4 +10,4 @@
 - FileManager
 - CommandManager
 
-- Диаграмма классов прилагается в файле `diagram.png`.
+Диаграмма классов прилагается в файле `diagram.png`.
